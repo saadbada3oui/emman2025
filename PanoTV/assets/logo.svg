@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="256" viewBox="0 0 1024 256">
+  <defs>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF6F3C"/>
+      <stop offset="100%" stop-color="#FF814F"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="256" fill="#1E1E2F"/>
+  <g transform="translate(48,40)">
+    <rect x="0" y="0" rx="24" ry="24" width="176" height="176" fill="#23233A"/>
+    <g transform="translate(32,28)">
+      <path d="M24 0h64a24 24 0 0124 24v64a24 24 0 01-24 24H24A24 24 0 010 88V24A24 24 0 0124 0z" fill="url(#accent)" opacity="0.15"/>
+      <path d="M22 18h44c10 0 18 8 18 18v44c0 10-8 18-18 18H22c-10 0-18-8-18-18V36c0-10 8-18 18-18z" fill="#1E1E2F"/>
+      <polygon points="30,32 86,64 30,96" fill="url(#accent)"/>
+    </g>
+  </g>
+  <g transform="translate(256,64)">
+    <text x="0" y="64" font-family="Poppins, Arial, sans-serif" font-weight="700" font-size="80" fill="#FFFFFF">Pano</text>
+    <text x="290" y="64" font-family="Poppins, Arial, sans-serif" font-weight="700" font-size="80" fill="url(#accent)">TV</text>
+    <text x="0" y="120" font-family="Roboto, Arial, sans-serif" font-weight="400" font-size="24" fill="#FFFFFF" opacity="0.8">Regardez la TV en direct</text>
+  </g>
+</svg>
+
