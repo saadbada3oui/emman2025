@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.chip.Chip xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/categoryChip"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginEnd="8dp"
+    android:background="@drawable/category_chip_background"
+    android:clickable="true"
+    android:focusable="true"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp"
+    android:paddingTop="8dp"
+    android:paddingBottom="8dp"
+    app:chipBackgroundColor="@color/accent"
+    app:chipStrokeColor="@color/accent"
+    app:chipStrokeWidth="1dp"
+    app:chipCornerRadius="20dp"
+    style="@style/Widget.PanoTV.Chip"
+    tools:text="Sports" />
+
+<TextView
+    android:id="@+id/categoryName"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:textAppearance="@style/TextAppearance.PanoTV.Button"
+    android:textColor="@color/white"
+    android:background="?attr/selectableItemBackgroundBorderless"
+    android:padding="12dp"
+    android:layout_marginEnd="8dp"
+    tools:text="Sports" />

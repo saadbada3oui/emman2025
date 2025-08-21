@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PanoTV</string>
+    
+    <!-- Navigation -->
+    <string name="nav_home">Accueil</string>
+    <string name="nav_favorites">Favoris</string>
+    <string name="nav_settings">Paramètres</string>
+    
+    <!-- Home Screen -->
+    <string name="search_channels">Rechercher des chaînes</string>
+    <string name="categories">Catégories</string>
+    <string name="popular_channels">Chaînes populaires</string>
+    <string name="recent_channels">Chaînes récentes</string>
+    
+    <!-- Categories -->
+    <string name="category_sports">Sports</string>
+    <string name="category_news">Actualités</string>
+    <string name="category_movies">Films</string>
+    <string name="category_series">Séries</string>
+    <string name="category_kids">Enfants</string>
+    <string name="category_music">Musique</string>
+    <string name="category_entertainment">Divertissement</string>
+    <string name="category_documentary">Documentaires</string>
+    
+    <!-- Player -->
+    <string name="player_buffering">Mise en mémoire tampon...</string>
+    <string name="player_error">Erreur de lecture</string>
+    <string name="player_retry">Réessayer</string>
+    <string name="player_fullscreen">Plein écran</string>
+    <string name="player_exit_fullscreen">Quitter le plein écran</string>
+    
+    <!-- Favorites -->
+    <string name="favorites_empty_title">Aucun favori</string>
+    <string name="favorites_empty_message">Vous n\'avez pas encore ajouté de chaînes à vos favoris</string>
+    <string name="favorites_added">Ajouté aux favoris</string>
+    <string name="favorites_removed">Retiré des favoris</string>
+    <string name="favorites_swipe_to_remove">Glissez pour supprimer</string>
+    
+    <!-- Settings -->
+    <string name="settings_title">Paramètres</string>
+    <string name="settings_dark_mode">Mode sombre</string>
+    <string name="settings_about">À propos</string>
+    <string name="settings_feedback">Commentaires</string>
+    <string name="settings_version">Version</string>
+    <string name="settings_developer">Développeur</string>
+    
+    <!-- About -->
+    <string name="about_title">À propos de PanoTV</string>
+    <string name="about_description">Application de streaming TV en direct moderne et professionnelle</string>
+    <string name="about_version">Version 1.0</string>
+    <string name="about_developer">Développé avec ❤️</string>
+    
+    <!-- General -->
+    <string name="loading">Chargement...</string>
+    <string name="error_network">Erreur de réseau</string>
+    <string name="error_generic">Une erreur s\'est produite</string>
+    <string name="retry">Réessayer</string>
+    <string name="cancel">Annuler</string>
+    <string name="ok">OK</string>
+    <string name="back">Retour</string>
+    
+    <!-- Actions -->
+    <string name="action_favorite">Favori</string>
+    <string name="action_unfavorite">Retirer des favoris</string>
+    <string name="action_share">Partager</string>
+    <string name="action_search">Rechercher</string>
+    
+    <!-- Content Descriptions -->
+    <string name="cd_favorite_button">Bouton favori</string>
+    <string name="cd_channel_logo">Logo de la chaîne</string>
+    <string name="cd_play_button">Bouton de lecture</string>
+    <string name="cd_pause_button">Bouton de pause</string>
+    <string name="cd_fullscreen_button">Bouton plein écran</string>
+    <string name="cd_back_button">Bouton retour</string>
+    <string name="cd_search_icon">Icône de recherche</string>
+    <string name="cd_menu_icon">Icône de menu</string>
+</resources>
