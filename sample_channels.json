@@ -1,0 +1,153 @@
+{
+  "version": "1.0",
+  "last_updated": "2024-01-15T10:00:00Z",
+  "categories": [
+    {
+      "id": "sports",
+      "name": "Sports",
+      "color": "#FF6F3C"
+    },
+    {
+      "id": "news",
+      "name": "Actualités",
+      "color": "#2196F3"
+    },
+    {
+      "id": "movies",
+      "name": "Films",
+      "color": "#9C27B0"
+    },
+    {
+      "id": "series",
+      "name": "Séries",
+      "color": "#4CAF50"
+    },
+    {
+      "id": "kids",
+      "name": "Enfants",
+      "color": "#FFC107"
+    },
+    {
+      "id": "music",
+      "name": "Musique",
+      "color": "#E91E63"
+    },
+    {
+      "id": "documentary",
+      "name": "Documentaires",
+      "color": "#607D8B"
+    }
+  ],
+  "channels": [
+    {
+      "id": "tf1",
+      "name": "TF1",
+      "description": "Première chaîne généraliste française",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/TF1_logo_2013.svg/200px-TF1_logo_2013.svg.png",
+      "stream_url": "https://tf1-hls-live-ssl.tf1.fr/tf1/1/hls/live_2328.m3u8",
+      "category": "news",
+      "language": "fr",
+      "quality": "HD",
+      "country": "France"
+    },
+    {
+      "id": "france2",
+      "name": "France 2",
+      "description": "Deuxième chaîne publique française",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/France_2_logo_2018.svg/200px-France_2_logo_2018.svg.png",
+      "stream_url": "https://france2-hls-live-ssl.francetv.fr/france2/1/hls/live_2328.m3u8",
+      "category": "news",
+      "language": "fr",
+      "quality": "HD",
+      "country": "France"
+    },
+    {
+      "id": "m6",
+      "name": "M6",
+      "description": "Chaîne généraliste privée française",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/M6_logo_2009.svg/200px-M6_logo_2009.svg.png",
+      "stream_url": "https://m6-hls-live-ssl.m6.fr/m6/1/hls/live_2328.m3u8",
+      "category": "news",
+      "language": "fr",
+      "quality": "HD",
+      "country": "France"
+    },
+    {
+      "id": "eurosport1",
+      "name": "Eurosport 1",
+      "description": "Chaîne sportive européenne",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Eurosport_1_logo_2015.svg/200px-Eurosport_1_logo_2015.svg.png",
+      "stream_url": "https://eurosport1-hls-live-ssl.eurosport.com/eurosport1/1/hls/live_2328.m3u8",
+      "category": "sports",
+      "language": "fr",
+      "quality": "HD",
+      "country": "France"
+    },
+    {
+      "id": "canal_plus",
+      "name": "Canal+",
+      "description": "Chaîne premium française",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Canal%2B_logo_2013.svg/200px-Canal%2B_logo_2013.svg.png",
+      "stream_url": "https://canalplus-hls-live-ssl.canal-plus.com/canalplus/1/hls/live_2328.m3u8",
+      "category": "movies",
+      "language": "fr",
+      "quality": "HD",
+      "country": "France"
+    },
+    {
+      "id": "disney_channel",
+      "name": "Disney Channel",
+      "description": "Chaîne pour enfants Disney",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Disney_Channel_logo_%282014%29.svg/200px-Disney_Channel_logo_%282014%29.svg.png",
+      "stream_url": "https://disney-hls-live-ssl.disney.com/disney/1/hls/live_2328.m3u8",
+      "category": "kids",
+      "language": "fr",
+      "quality": "HD",
+      "country": "France"
+    },
+    {
+      "id": "mtv",
+      "name": "MTV France",
+      "description": "Chaîne musicale MTV",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/MTV-2021-LOGO.svg/200px-MTV-2021-LOGO.svg.png",
+      "stream_url": "https://mtv-hls-live-ssl.mtv.com/mtv/1/hls/live_2328.m3u8",
+      "category": "music",
+      "language": "fr",
+      "quality": "HD",
+      "country": "France"
+    },
+    {
+      "id": "arte",
+      "name": "Arte",
+      "description": "Chaîne culturelle franco-allemande",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Arte_Logo_2017.svg/200px-Arte_Logo_2017.svg.png",
+      "stream_url": "https://arte-hls-live-ssl.arte.tv/arte/1/hls/live_2328.m3u8",
+      "category": "documentary",
+      "language": "fr",
+      "quality": "HD",
+      "country": "France"
+    },
+    {
+      "id": "bfmtv",
+      "name": "BFM TV",
+      "description": "Chaîne d'information en continu",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/BFM_TV_logo_2016.svg/200px-BFM_TV_logo_2016.svg.png",
+      "stream_url": "https://bfmtv-hls-live-ssl.bfmtv.com/bfmtv/1/hls/live_2328.m3u8",
+      "category": "news",
+      "language": "fr",
+      "quality": "HD",
+      "country": "France"
+    },
+    {
+      "id": "france24",
+      "name": "France 24",
+      "description": "Chaîne d'information internationale",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/France24_logo.svg/200px-France24_logo.svg.png",
+      "stream_url": "https://france24-hls-live-ssl.france24.com/france24/1/hls/live_2328.m3u8",
+      "category": "news",
+      "language": "fr",
+      "quality": "HD",
+      "country": "France"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PanoTV</string>
+    
+    <!-- Navigation -->
+    <string name="nav_home">Accueil</string>
+    <string name="nav_favorites">Favoris</string>
+    <string name="nav_settings">Paramètres</string>
+    
+    <!-- Home Screen -->
+    <string name="search_hint">Rechercher des chaînes...</string>
+    <string name="categories_title">Catégories</string>
+    <string name="channels_title">Chaînes</string>
+    <string name="loading">Chargement...</string>
+    <string name="error_loading_channels">Erreur lors du chargement des chaînes</string>
+    <string name="retry">Réessayer</string>
+    <string name="pull_to_refresh">Tirer pour actualiser</string>
+    
+    <!-- Categories -->
+    <string name="category_all">Toutes</string>
+    <string name="category_sports">Sports</string>
+    <string name="category_news">Actualités</string>
+    <string name="category_movies">Films</string>
+    <string name="category_series">Séries</string>
+    <string name="category_kids">Enfants</string>
+    <string name="category_music">Musique</string>
+    <string name="category_documentary">Documentaires</string>
+    
+    <!-- Favorites -->
+    <string name="favorites_empty_title">Aucun favori</string>
+    <string name="favorites_empty_message">Vous n\'avez pas encore ajouté de chaînes favorites.\nTouchez le cœur sur vos chaînes préférées pour les ajouter ici.</string>
+    <string name="add_to_favorites">Ajouter aux favoris</string>
+    <string name="remove_from_favorites">Retirer des favoris</string>
+    <string name="added_to_favorites">Ajouté aux favoris</string>
+    <string name="removed_from_favorites">Retiré des favoris</string>
+    
+    <!-- Video Player -->
+    <string name="player_loading">Chargement de la vidéo...</string>
+    <string name="player_error">Erreur de lecture</string>
+    <string name="player_error_message">Impossible de lire cette chaîne. Vérifiez votre connexion internet.</string>
+    <string name="player_buffering">Mise en mémoire tampon...</string>
+    <string name="live">EN DIRECT</string>
+    <string name="fullscreen">Plein écran</string>
+    <string name="exit_fullscreen">Quitter le plein écran</string>
+    
+    <!-- Settings -->
+    <string name="settings_title">Paramètres</string>
+    <string name="settings_appearance">Apparence</string>
+    <string name="settings_dark_mode">Mode sombre</string>
+    <string name="settings_dark_mode_summary">Utiliser le thème sombre</string>
+    <string name="settings_about">À propos</string>
+    <string name="settings_version">Version</string>
+    <string name="settings_developer">Développeur</string>
+    <string name="settings_feedback">Commentaires</string>
+    <string name="settings_feedback_summary">Envoyer des commentaires ou signaler un problème</string>
+    
+    <!-- About -->
+    <string name="about_title">À propos de PanoTV</string>
+    <string name="about_description">PanoTV est une application de streaming moderne qui vous permet de regarder vos chaînes de télévision préférées en direct.</string>
+    <string name="about_version">Version %1$s</string>
+    <string name="about_developer">Développé avec ❤️</string>
+    
+    <!-- Common -->
+    <string name="ok">OK</string>
+    <string name="cancel">Annuler</string>
+    <string name="close">Fermer</string>
+    <string name="back">Retour</string>
+    <string name="share">Partager</string>
+    <string name="no_internet">Pas de connexion internet</string>
+    <string name="check_connection">Vérifiez votre connexion internet et réessayez</string>
+    
+    <!-- Error Messages -->
+    <string name="error_generic">Une erreur s\'est produite</string>
+    <string name="error_network">Erreur de réseau</string>
+    <string name="error_timeout">Délai d\'attente dépassé</string>
+    <string name="error_server">Erreur du serveur</string>
+    
+    <!-- Content Descriptions -->
+    <string name="cd_channel_logo">Logo de la chaîne</string>
+    <string name="cd_favorite_button">Bouton favori</string>
+    <string name="cd_search_button">Bouton de recherche</string>
+    <string name="cd_play_button">Bouton de lecture</string>
+    <string name="cd_pause_button">Bouton de pause</string>
+    <string name="cd_back_button">Bouton retour</string>
+    <string name="cd_settings_button">Bouton paramètres</string>
+</resources>
