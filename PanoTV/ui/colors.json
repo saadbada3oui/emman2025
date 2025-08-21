@@ -1,0 +1,14 @@
+{
+  "primary": "#1E1E2F",
+  "background": "#1E1E2F",
+  "surface": "#23233A",
+  "card": "#2A2A44",
+  "accent": "#FF6F3C",
+  "onPrimary": "#FFFFFF",
+  "onSurface": "#FFFFFF",
+  "divider": "#3A3A5A",
+  "success": "#2ECC71",
+  "warning": "#F1C40F",
+  "error": "#E74C3C"
+}
+

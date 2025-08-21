@@ -1,0 +1,120 @@
+{
+  "meta": {
+    "version": 1,
+    "updatedAt": "2025-01-01T00:00:00Z",
+    "lang": "fr"
+  },
+  "categories": [
+    {
+      "id": "sports",
+      "name": "Sports",
+      "channels": [
+        {
+          "id": "sport-demo-1",
+          "name": "Sport Demo 1",
+          "description": "Chaîne de sport de démonstration",
+          "logo": "https://placehold.co/200x200?text=Sport+1",
+          "stream": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+          "tags": ["HD", "HLS"]
+        },
+        {
+          "id": "sport-demo-2",
+          "name": "Sport Demo 2",
+          "description": "Événements sportifs en continu (démo)",
+          "logo": "https://placehold.co/200x200?text=Sport+2",
+          "stream": "https://cph-p2p-msl.akamaized.net/hls/live/2000341/test/master.m3u8",
+          "tags": ["HLS"]
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "name": "Actualités",
+      "channels": [
+        {
+          "id": "news-demo-1",
+          "name": "News Demo 1",
+          "description": "Chaîne d'actualités (démo)",
+          "logo": "https://placehold.co/200x200?text=News+1",
+          "stream": "https://test-streams.mux.dev/test_001/stream.m3u8",
+          "tags": ["SD", "HLS"]
+        },
+        {
+          "id": "news-demo-2",
+          "name": "News Demo 2",
+          "description": "Infos en direct (démo)",
+          "logo": "https://placehold.co/200x200?text=News+2",
+          "stream": "https://test-streams.mux.dev/ptsvenice/PTS-Venice.m3u8",
+          "tags": ["HLS"]
+        }
+      ]
+    },
+    {
+      "id": "movies",
+      "name": "Films",
+      "channels": [
+        {
+          "id": "movies-demo-1",
+          "name": "Films Demo 1",
+          "description": "Sélection de films (démo)",
+          "logo": "https://placehold.co/200x200?text=Films+1",
+          "stream": "https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8",
+          "tags": ["HD", "HLS"]
+        },
+        {
+          "id": "movies-demo-2",
+          "name": "Films Demo 2",
+          "description": "Grands classiques (démo)",
+          "logo": "https://placehold.co/200x200?text=Films+2",
+          "stream": "https://test-streams.mux.dev/bbb-abr/bbb.m3u8",
+          "tags": ["HD"]
+        }
+      ]
+    },
+    {
+      "id": "kids",
+      "name": "Enfants",
+      "channels": [
+        {
+          "id": "kids-demo-1",
+          "name": "Kids Demo 1",
+          "description": "Dessins animés (démo)",
+          "logo": "https://placehold.co/200x200?text=Kids+1",
+          "stream": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+          "tags": ["HLS"]
+        },
+        {
+          "id": "kids-demo-2",
+          "name": "Kids Demo 2",
+          "description": "Programmes jeunesse (démo)",
+          "logo": "https://placehold.co/200x200?text=Kids+2",
+          "stream": "https://cph-p2p-msl.akamaized.net/hls/live/2000341/test/master.m3u8",
+          "tags": ["HLS"]
+        }
+      ]
+    },
+    {
+      "id": "series",
+      "name": "Séries",
+      "channels": [
+        {
+          "id": "series-demo-1",
+          "name": "Séries Demo 1",
+          "description": "Séries TV (démo)",
+          "logo": "https://placehold.co/200x200?text=Series+1",
+          "stream": "https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8",
+          "tags": ["HD"]
+        },
+        {
+          "id": "series-demo-2",
+          "name": "Séries Demo 2",
+          "description": "Épisodes en continu (démo)",
+          "logo": "https://placehold.co/200x200?text=Series+2",
+          "stream": "https://test-streams.mux.dev/bbb-abr/bbb.m3u8",
+          "tags": ["HLS"]
+        }
+      ]
+    }
+  ]
+}
+
