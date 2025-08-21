@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary_dark_blue">#1E1E2F</color>
+    <color name="primary_dark_blue_variant">#2A2A3E</color>
+    
+    <!-- Secondary Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="light_gray">#F5F5F5</color>
+    <color name="medium_gray">#CCCCCC</color>
+    <color name="dark_gray">#666666</color>
+    <color name="black">#000000</color>
+    
+    <!-- Accent Colors -->
+    <color name="accent_orange">#FF6F3C</color>
+    <color name="accent_orange_dark">#E55A2B</color>
+    <color name="accent_orange_light">#FF8A5C</color>
+    
+    <!-- Status Colors -->
+    <color name="success_green">#4CAF50</color>
+    <color name="error_red">#F44336</color>
+    <color name="warning_yellow">#FF9800</color>
+    
+    <!-- Background Colors -->
+    <color name="background_primary">#1E1E2F</color>
+    <color name="background_secondary">#2A2A3E</color>
+    <color name="background_card">#FFFFFF</color>
+    <color name="background_overlay">#80000000</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#CCCCCC</color>
+    <color name="text_tertiary">#666666</color>
+    <color name="text_on_card">#1E1E2F</color>
+    
+    <!-- Gradient Colors -->
+    <color name="gradient_start">#1E1E2F</color>
+    <color name="gradient_end">#000000</color>
+    
+    <!-- Transparent Colors -->
+    <color name="transparent">#00000000</color>
+    <color name="semi_transparent_black">#80000000</color>
+    <color name="semi_transparent_white">#80FFFFFF</color>
+</resources>

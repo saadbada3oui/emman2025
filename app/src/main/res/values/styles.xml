@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    
+    <!-- Switch Theme -->
+    <style name="SwitchTheme" parent="Theme.MaterialComponents.DayNight">
+        <item name="colorAccent">@color/accent_orange</item>
+        <item name="colorControlActivated">@color/accent_orange</item>
+        <item name="colorSwitchThumbNormal">@color/medium_gray</item>
+        <item name="android:colorForeground">@color/accent_orange</item>
+    </style>
+    
+</resources>
